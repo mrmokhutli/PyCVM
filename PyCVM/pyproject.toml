@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyCVM"
+version = "0.1.0"
+description = "Customer Value Management (CVM) analytics engine"
+authors = [{name = "Mokhutli Letsae", email = "mokhutliletsaer@gmail.com"}]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["pandas>=1.3"]
+
+[project.urls]
+Homepage = "https://github.com/mrmokhutli/PyCVM"
